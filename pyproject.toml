@@ -9,6 +9,8 @@ dependencies = [
     "torch>=2.7.0",
     "torchvision>=0.22.0",
     "glfw>=2.10.0",
+    "pandas>=2.3.3",
+    "scikit-learn>=1.7.2",
 ]
 
 [[tool.uv.index]]

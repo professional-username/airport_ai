@@ -11,3 +11,5 @@ devenv.local.yaml
 
 __pycache__
 assets
+.aider*
+outputs
