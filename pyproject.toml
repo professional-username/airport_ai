@@ -1,11 +1,11 @@
 [project]
 name = "airport-ai"
 version = "0.1.0"
-description = "Add your description here"
+description = "Taxi time prediction using machine learning"
 readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [
-    # Torch and torchvision
+    "hydra-core",
     "torch>=2.7.0",
     "torchvision>=0.22.0",
     "glfw>=2.10.0",

@@ -1,0 +1,19 @@
+# PCA configuration
+defaults:
+  - _self_
+
+data:
+  input_path: "features.csv"
+  train_output_path: "train_reduced_gX.csv"
+  val_output_path: "validation_reduced_gX.csv"
+  test_output_path: "test_reduced_gX.csv"
+  
+split:
+  train_ratio: 0.7
+  val_ratio: 0.2
+  test_ratio: 0.1
+  random_state: 42
+
+pca:
+  variance_threshold: 0.95
+  scale_features: true
