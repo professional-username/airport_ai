@@ -2,30 +2,33 @@
 
 Machine learning case study for predicting aircraft taxi times at Manchester International Airport (MAN).
 
-## Project Status
-🚧 **Under Development** - Placeholder implementations in progress
+## Current Status
 
-## Current Structure
+**Implemented:**
+- Basic project structure with placeholder implementations
+- Hydra configuration management for PCA
+- Dependencies set up in pyproject.toml
+
+**TODO:**
+- Collect/select and preprocess data to generate `features.csv`
+- Implement PCA logic
+- Implement Neural Network model
+- Implement Linear Regression model
+- Implement ANFIS model (Python alternative)
+- Model comparison and evaluation
+
+## Configuration
+
+This project uses [Hydra](https://hydra.cc/docs/intro/) for configuration management. Configuration files are in the `config/` directory.
+
+## Usage
+
+```bash
+cd src
+python PCA_gX.py
 ```
-.
-├── src/
-│   ├── PCA_gX.py          # TODO: PCA feature selection
-│   ├── NN_gX.py           # TODO: Neural Network
-│   ├── LR_gX.py           # TODO: Linear Regression
-│   └── main.py            # Main coordination (optional)
-├── ANFIS_gX.m             # TODO: ANFIS (MATLAB)
-└── README.md
+
+Override configuration values:
+```bash
+python PCA_gX.py data.input_path=my_features.csv pca.variance_threshold=0.90
 ```
-
-## Next Steps
-1. Collect/select and preprocess data to generate `features.csv`
-2. Implement PCA for feature selection
-3. Implement Neural Network model
-4. Implement Linear Regression model  
-5. Implement ANFIS in MATLAB
-6. Compare models and generate results
-
-## Notes
-- Replace 'X' in filenames with your group letter
-- Follow the data set rules: 10x features to 2500 data points max
-- Use same train/validation/test split for all models
