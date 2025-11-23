@@ -17,6 +17,12 @@ Machine learning case study for predicting aircraft taxi times at Manchester Int
 - Implement ANFIS model (Python alternative)
 - Model comparison and evaluation
 
+## Development Environment
+
+This project uses:
+- **[devenv](https://devenv.sh/)** for reproducible development environments
+- **[uv](https://docs.astral.sh/uv/)** for fast Python package management
+
 ## Configuration
 
 This project uses [Hydra](https://hydra.cc/docs/intro/) for configuration management. Configuration files are in the `config/` directory.
